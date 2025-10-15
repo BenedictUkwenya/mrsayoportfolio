@@ -1,13 +1,13 @@
 import React from "react";
 import Image from "next/image";
-import Slider from "../ui/Slider";
+import CpiCarousel from "../ui/CpiCarousel";
 
 export default function CPIWhitePaperSection() {
   return (
     <section className="relative bg-white py-16 lg:py-24">
       <div className="max-w-[1728px] mx-auto px-6">
         <div className="text-center mb-16">
-          <h2 className="text-portfolio-primary font-poppins text-4xl md:text-5xl font-normal mb-4">
+          <h2 className="text-[#BD1842] font-poppins text-4xl md:text-5xl font-normal mb-4">
             Featured Project: CPI White Paper
           </h2>
           <p
@@ -18,12 +18,12 @@ export default function CPIWhitePaperSection() {
           </p>
         </div>
 
-        <Slider>
+        <CpiCarousel>
           {/* Slide 1: Context, Problem, Role, Stakeholders, Process */}
           <div className="relative">
             <div className="bg-white border-l-[19px] border-r-[19px] border-[rgba(153,0,0,0.5)] rounded-lg p-8 md:p-12">
               <div className="text-center mb-8">
-                <h3 className="text-portfolio-primary font-poppins text-3xl md:text-4xl mb-4">
+                <h3 className="text-[#BD1842] font-poppins text-3xl md:text-4xl mb-4">
                   Strategic Selection Of Delivery Modes For Mental Health Workforce Training
                 </h3>
                 <p
@@ -34,7 +34,7 @@ export default function CPIWhitePaperSection() {
                 </p>
               </div>
 
-              <div className="absolute left-12 top-0 w-[121px] h-[189px] bg-portfolio-primary flex items-center justify-center">
+              <div className="absolute left-12 top-0 w-[121px] h-[189px] bg-[#BD1842] flex items-center justify-center">
                 <span
                   className="text-white text-6xl font-bold"
                   style={{ fontFamily: "Impact, sans-serif" }}
@@ -70,7 +70,7 @@ export default function CPIWhitePaperSection() {
                 <div className="space-y-6" style={{ fontFamily: "Georgia, serif" }}>
                   <div>
                     <h4
-                      className="text-portfolio-primary text-2xl md:text-3xl font-bold mb-3"
+                      className="text-[#BD1842] text-2xl md:text-3xl font-bold mb-3"
                       style={{ fontFamily: "Britannic Bold, Impact, sans-serif" }}
                     >
                       Context
@@ -84,7 +84,7 @@ export default function CPIWhitePaperSection() {
 
                   <div>
                     <h4
-                      className="text-portfolio-primary text-2xl md:text-3xl font-bold mb-3"
+                      className="text-[#BD1842] text-2xl md:text-3xl font-bold mb-3"
                       style={{ fontFamily: "Britannic Bold, Impact, sans-serif" }}
                     >
                       Problem
@@ -98,7 +98,7 @@ export default function CPIWhitePaperSection() {
 
                   <div>
                     <h4
-                      className="text-portfolio-primary text-2xl md:text-3xl font-bold mb-3"
+                      className="text-[#BD1842] text-2xl md:text-3xl font-bold mb-3"
                       style={{ fontFamily: "Britannic Bold, Impact, sans-serif" }}
                     >
                       My Role
@@ -111,7 +111,7 @@ export default function CPIWhitePaperSection() {
 
                   <div>
                     <h4
-                      className="text-portfolio-primary text-2xl md:text-3xl font-bold mb-3"
+                      className="text-[#BD1842] text-2xl md:text-3xl font-bold mb-3"
                       style={{ fontFamily: "Britannic Bold, Impact, sans-serif" }}
                     >
                       Stakeholders
@@ -125,7 +125,7 @@ export default function CPIWhitePaperSection() {
               </div>
 
               {/* Process Section */}
-              <div className="bg-gradient-to-b from-portfolio-primary to-[#570B1E] text-white p-8 rounded-lg">
+              <div className="bg-gradient-to-b from-[#BD1842] to-[#570B1E] text-white p-8 rounded-lg">
                 <div className="flex flex-col md:flex-row gap-8 items-center">
                   <div className="relative w-full md:w-1/3 aspect-video">
                     <Image
@@ -161,7 +161,7 @@ export default function CPIWhitePaperSection() {
           <div className="relative">
             <div className="bg-white border-l-[19px] border-r-[19px] border-[rgba(153,0,0,0.5)] rounded-lg p-8 md:p-12">
               <div className="text-center mb-8">
-                <h3 className="text-portfolio-primary font-poppins text-3xl md:text-4xl mb-4">
+                <h3 className="text-[#BD1842] font-poppins text-3xl md:text-4xl mb-4">
                   Strategic Selection Of Delivery Modes For Mental Health Workforce Training
                 </h3>
                 <p
@@ -184,7 +184,7 @@ export default function CPIWhitePaperSection() {
 
               <div className="grid md:grid-cols-3 gap-6">
                 {/* Framework 1: Learning Objective Assessment */}
-                <div className="bg-portfolio-primary text-white p-6 rounded-lg">
+                <div className="bg-[#BD1842] text-white p-6 rounded-lg">
                   <div className="bg-[#303030] p-4 rounded-lg mb-6">
                     <h4 className="text-xl md:text-2xl font-bold text-center" style={{ fontFamily: "Britannic Bold, Impact, sans-serif" }}>
                       Learning Objective Assessment
@@ -222,7 +222,7 @@ export default function CPIWhitePaperSection() {
                 </div>
 
                 {/* Framework 2: Form of Delivery */}
-                <div className="bg-portfolio-primary text-white p-6 rounded-lg">
+                <div className="bg-[#BD1842] text-white p-6 rounded-lg">
                   <div className="bg-[#303030] p-4 rounded-lg mb-6">
                     <h4 className="text-xl md:text-2xl font-bold text-center" style={{ fontFamily: "Britannic Bold, Impact, sans-serif" }}>
                       Framework for Choosing a Form of Delivery FOR Learning
@@ -282,7 +282,7 @@ export default function CPIWhitePaperSection() {
                 </div>
 
                 {/* Framework 3: Learning Delivery Mode */}
-                <div className="bg-portfolio-primary text-white p-6 rounded-lg">
+                <div className="bg-[#BD1842] text-white p-6 rounded-lg">
                   <div className="bg-[#303030] p-4 rounded-lg mb-6">
                     <h4 className="text-xl md:text-2xl font-bold text-center" style={{ fontFamily: "Britannic Bold, Impact, sans-serif" }}>
                       Framework for Choosing a Learning Delivery Mode
@@ -350,7 +350,7 @@ export default function CPIWhitePaperSection() {
           <div className="relative">
             <div className="bg-white border-l-[19px] border-r-[19px] border-[rgba(153,0,0,0.5)] rounded-lg p-8 md:p-12">
               <div className="text-center mb-8">
-                <h3 className="text-portfolio-primary font-poppins text-3xl md:text-4xl mb-4">
+                <h3 className="text-[#BD1842] font-poppins text-3xl md:text-4xl mb-4">
                   Strategic Selection Of Delivery Modes For Mental Health Workforce Training
                 </h3>
                 <p
@@ -380,7 +380,7 @@ export default function CPIWhitePaperSection() {
                 </p>
               </div>
 
-              <div className="bg-portfolio-primary text-white p-6 rounded-b-lg mb-6 overflow-x-auto">
+              <div className="bg-[#BD1842] text-white p-6 rounded-b-lg mb-6 overflow-x-auto">
                 <table className="w-full text-[9px] md:text-xs" style={{ fontFamily: "Georgia, serif" }}>
                   <thead>
                     <tr className="border-b border-white">
@@ -543,7 +543,7 @@ export default function CPIWhitePaperSection() {
           <div className="relative">
             <div className="bg-white border-l-[19px] border-r-[19px] border-[rgba(153,0,0,0.5)] rounded-lg p-8 md:p-12">
               <div className="text-center mb-8">
-                <h3 className="text-portfolio-primary font-poppins text-3xl md:text-4xl mb-4">
+                <h3 className="text-[#BD1842] font-poppins text-3xl md:text-4xl mb-4">
                   Strategic Selection Of Delivery Modes For Mental Health Workforce Training
                 </h3>
                 <p
@@ -554,7 +554,7 @@ export default function CPIWhitePaperSection() {
                 </p>
               </div>
 
-              <div className="absolute left-12 top-0 w-[121px] h-[180px] bg-portfolio-primary flex items-center justify-center">
+              <div className="absolute left-12 top-0 w-[121px] h-[180px] bg-[#BD1842] flex items-center justify-center">
                 <span
                   className="text-white text-6xl font-bold"
                   style={{ fontFamily: "Impact, sans-serif" }}
@@ -563,7 +563,7 @@ export default function CPIWhitePaperSection() {
                 </span>
               </div>
 
-              <div className="bg-gradient-to-b from-portfolio-primary to-[#7B0D29] text-white rounded-lg p-8 md:p-12 mb-6 relative overflow-hidden">
+              <div className="bg-gradient-to-b from-[#BD1842] to-[#7B0D29] text-white rounded-lg p-8 md:p-12 mb-6 relative overflow-hidden">
                 {/* Decorative circles */}
                 <div className="absolute right-0 top-0 w-[500px] h-[500px] rounded-full bg-[rgba(126,14,42,0.57)] -translate-y-1/3 translate-x-1/3"></div>
                 
@@ -579,13 +579,13 @@ export default function CPIWhitePaperSection() {
                     <p>• Clear implementation roadmap</p>
                     <p className="pl-6">(Foundation & Planning → Design & Development → Implementation & Scaling → Sustainability & Innovation).</p>
                   </div>
-                  <button className="border-2 border-white rounded-xl px-6 py-2 text-xl font-bold hover:bg-white hover:text-portfolio-primary transition-colors" style={{ fontFamily: "Britannic Bold, Impact, sans-serif" }}>
+                  <button className="border-2 border-white rounded-xl px-6 py-2 text-xl font-bold hover:bg-white hover:text-[#BD1842] transition-colors" style={{ fontFamily: "Britannic Bold, Impact, sans-serif" }}>
                     Read more
                   </button>
                 </div>
               </div>
 
-              <div className="bg-gradient-to-b from-portfolio-primary to-[#7B0D29] text-white rounded-lg p-8 md:p-12 mb-6">
+              <div className="bg-gradient-to-b from-[#BD1842] to-[#7B0D29] text-white rounded-lg p-8 md:p-12 mb-6">
                 <h4
                   className="text-3xl md:text-4xl font-bold mb-6"
                   style={{ fontFamily: "Britannic Bold, Impact, sans-serif" }}
@@ -599,14 +599,14 @@ export default function CPIWhitePaperSection() {
                 </div>
               </div>
 
-              <div className="bg-gradient-to-b from-[#7B0D29] to-portfolio-primary text-white rounded-lg p-8 md:p-12 text-center">
+              <div className="bg-gradient-to-b from-[#7B0D29] to-[#BD1842] text-white rounded-lg p-8 md:p-12 text-center">
                 <p className="text-xl md:text-2xl" style={{ fontFamily: "Georgia, serif" }}>
                   The shift from "pick a tool" to explicit decision levels helped CPI link pedagogy to operations — and made scale + quality a both/and, not a trade‑off.
                 </p>
               </div>
             </div>
           </div>
-        </Slider>
+        </CpiCarousel>
       </div>
     </section>
   );
