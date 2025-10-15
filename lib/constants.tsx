@@ -24,7 +24,7 @@ export const SOCIAL_ICONS: SocialIcon[] = [
 export const NAV_MENU: NavMenuItem[] = [
   { name: "Home", navURL: "/" },
   { name: "About", navURL: "/more-about-me" },
-  { name: "Portfolio", navURL: "/portfolio" },
+  { name: "Portfolio", navURL: "/portfolio2" },
   { name: "Resources", navURL: "/resources" },
 ];
 

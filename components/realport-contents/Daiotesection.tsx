@@ -1,10 +1,6 @@
-// This component itself does not need 'use client' as it has no hooks.
-// However, the <Slider> component it uses WILL need to be a Client Component.
 import React from "react";
-import Image from "next/image"; // Import the Next.js Image component
-
-// This path assumes your Slider component will live at `components/Slider.tsx`
-import Slider from "./Slider";
+import Image from "next/image";
+import Slider from "../ui/Slider";
 
 export default function DaoitCarouselSection() {
   return (

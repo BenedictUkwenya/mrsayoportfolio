@@ -15,6 +15,7 @@ import HeroSection from "../../components/realport-contents/Headersection"
 import AboutSection from "../../components/realport-contents/Aboutsection";
 import PortfolioOverviewSection from "../../components/realport-contents/Portfoliooverviewsection";
 import DaoitCarouselSection from "../../components/realport-contents/Daiotesection";
+import CPIWhitePaperSection from "../../components/realport-contents/CPIWhitePaperSection";
 
 export default function PortfolioPage() { // Named it PortfolioPage to avoid conflict if you have a Portfolio component
   const [emblaRef, emblaApi] = useEmblaCarousel({ loop: true });
@@ -33,7 +34,8 @@ export default function PortfolioPage() { // Named it PortfolioPage to avoid con
       <AboutSection />
       <PortfolioOverviewSection />
       <DaoitCarouselSection />
-      
+      <CPIWhitePaperSection />
+
       {/* Footer Section */}
       <footer className="bg-white py-12 border-t border-gray-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
